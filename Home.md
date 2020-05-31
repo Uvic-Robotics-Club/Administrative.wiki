@@ -8,3 +8,7 @@ Welcome to the UVic Robotics Club wiki. We are a group of university students wh
 * [Instagram](https://www.instagram.com/uvicrobotics/)
 * [Twitter](https://twitter.com/RoboticsUvic)
 * Email us at uvic.robotics@gmail.com
+
+# Getting Started
+
+New to the club? Check out the **New Members** pages in the sidebar.
