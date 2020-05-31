@@ -2,7 +2,7 @@
 =====================
 
 ### System Overview
-- [System Overview](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/System-Overview)
+- [System Diagrams](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/System-Overview)
 - [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Scheduler)
 
 ### New Members
