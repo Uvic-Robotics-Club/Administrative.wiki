@@ -5,6 +5,7 @@
 - [System Overview](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/System-Overview)
 
 ### New Members
+- [Welcome](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Welcome)
 - [CIRC](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Canadian-International-Rover-Challenge)
 - [Slack](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Slack)
 
