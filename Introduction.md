@@ -7,10 +7,6 @@
 
 # 2. Teams
 
-* Business Team
-* Electrical Team
-* Mechanical Team
-* Science Team
-* Software Team
+UVic Robotics is split up into several different teams that work together: Business, Electrical, Mechanical, Science, and Software.
 
 # 3. FAQ
