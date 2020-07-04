@@ -5,6 +5,7 @@
 - [System Diagrams](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/System-Overview)
 - [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Scheduler)
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Runt-Rover)
+- [Camera](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Camera)
 
 ### New Members
 - [Introduction](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Introduction)
