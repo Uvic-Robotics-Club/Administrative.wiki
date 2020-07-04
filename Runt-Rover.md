@@ -1,7 +1,10 @@
 # Contents
 1. [Overview](#1-overview)
 2. [Components](#2-components)
-3. [Wiring](#3-wiring)
+3. [Wiring](#3-wiring)  
+3.1. [Motor Drivers](#31-motor-drivers)  
+3.2. [Arduino](#32-arduino)  
+3.3. [Power](#33-power)  
 4. [Future Development](#4-future-development)
 5. [Setup Instructions](#5-setup-instructions)
 
@@ -24,7 +27,7 @@ The Runt Rover will use the following components:
 
 # 3. Wiring
 
-## 3.1 Motor Drivers
+## 3.1. Motor Drivers
 Information on wiring the motor drivers is found on the [BD65496MUV motor driver page](https://www.pololu.com/product/2960). The motor drivers use the `PWM (MODE)` pin to select one of the two possible control interface modes (IN/IN or EN/IN). 
 
 <img src="https://a.pololu-files.com/picture/0J6512.400.jpg?97e8cda0de4a4ef3d0e39d8596ebec00" height="150">
@@ -35,7 +38,7 @@ For our setup, we drive the `PWM (MODE)` pin high to select EN/IN mode. This all
 <img src="https://a.pololu-files.com/picture/0J6514.600.jpg?1dac03ea919a7810f8e1552d43269ebb" height="300">
 
 
-## 3.2 Arduino
+## 3.2. Arduino
 
 | Wheel | Direction Pin | PWM Pin | 
 | --- | --- | --- |
@@ -46,7 +49,7 @@ For our setup, we drive the `PWM (MODE)` pin high to select EN/IN mode. This all
 | Right middle | 12 | 10 |
 | Right front | 13 | 11 |
 
-## 3.3 Power
+## 3.3. Power
 
 The Dewalt battery will power the motors for each wheel. The USB Power bank will power the Arduino Nano.
 
