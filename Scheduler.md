@@ -1,8 +1,15 @@
-# Scheduler
+# Contents 
+1. [Overview](#1-overview)
+2. [Explanation](#2-explanation)
+3. [Example](#3-example-a-simple-producer-and-consumer)
+4. [Architectural Notes](#4-architectural-notes)
+5. [Reasons for Development](#5-reasons-for-development)
 
-The Scheduler will schedule tasks, such as sending/receiving video data, Rover movement controls, and sensor data between the Base Station and the Rover. Some tasks may have a higher priority over other tasks and may run more often.
+# 1. Overview
 
-# Explanation
+The Scheduler (found [here](https://github.com/Uvic-Robotics-Club/Scheduler)) will schedule tasks, such as sending/receiving video data, Rover movement controls, and sensor data between the Base Station and the Rover. Some tasks may have a higher priority over other tasks and may run more often.
+
+# 2. Explanation
 
 The Scheduler is a mechanism that allows us to place a sequence of tasks into a queue, and executes each task in an ordered fashion, streamlining communication between different parts of an application. For example, instead of a class having to directly reference multiple other classes and pass data to them, it does not have to worry about that, and is only concerned with providing the function to be called when it is passed to the scheduler. 
 
@@ -38,9 +45,7 @@ On the other hand, _Thread 2_ handles the actual execution of each task that has
 
 ![Scheduler Example Diagram](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/scheduler_diagrams/scheduler_example.png)
 
-# Usage
-
-## Example 1: A simple Producer and Consumer
+# 3. Example: A simple Producer and Consumer
 
 *This is a hypothetical example, not our actual implementation.*
 
@@ -85,7 +90,7 @@ You will notice that when we create the instance of the producer and consumer, w
 
 In practice, it is possible to add as many functions to be called with `currentCommand` as needed. 
 
-# Architectural Notes
+# 4. Architectural Notes
 
 The usage of the scheduler involves implemented an **Observer** design pattern, where the subject, a.k.a. the producer, maintains a list of its dependents, a.k.a. the consumers.
 
@@ -95,7 +100,7 @@ Below is a diagram representing that pattern:
 
 ![Scheduler observer pattern](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/scheduler_diagrams/scheduler_observer_pattern.png)
 
-# Reasons for Development
+# 5. Reasons for Development
 
 The Scheduler is the new central software that replaced ROS, which had a steep learning curve, was incompatible with Windows, and did not teach transferable skills to new recruits.
 
