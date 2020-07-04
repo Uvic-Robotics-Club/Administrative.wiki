@@ -11,6 +11,8 @@
 # 1. Overview
 The Runt Rover is the name for the club's mini-rover that is used by the Software Team to test out new features. It has six wheels and can be driven with a joystick.
 
+![Runt Rover 3D](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/rover_3d.png)
+
 # 2. Components
 The Runt Rover will use the following components:
 | Name | Use | Information |
