@@ -3,8 +3,8 @@
 Welcome to the UVic Robotics Club wiki. We are a group of university students who work together to compete in the [Canadian International Rover Challenge](https://circ.cstag.ca/).
 
 # Contact
-* [Slack](https://roboticsuvic.slack.com/)
 * [Website](https://uvicroboticsclub.wordpress.com/)
+* [Slack](https://roboticsuvic.slack.com/)
 * [Instagram](https://www.instagram.com/uvicrobotics/)
 * [Twitter](https://twitter.com/RoboticsUvic)
 * Email us at uvic.robotics@gmail.com
