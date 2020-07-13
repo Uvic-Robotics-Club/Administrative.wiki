@@ -1,7 +1,7 @@
 [UVic Robotics Club](https://github.com/Uvic-Robotics-Club/Scheduler/wiki)
 =====================
 
-### System Overview
+### Software System Overview
 - [System Diagrams](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/System-Overview)
 - [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Scheduler)
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Runt-Rover)
