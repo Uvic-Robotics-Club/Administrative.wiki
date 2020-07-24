@@ -11,21 +11,21 @@
 # 1. Overview
 The Runt Rover is the name for the club's mini-rover that is used by the Software Team to test out new features. It has six wheels and can be driven with a joystick.
 
-![Runt Rover 3D](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/rover_3d.png)
-
 # 2. Components
+![Runt Rover Labelled](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/runt_rover_diagram.png)  
+
 The Runt Rover will use the following components:
-| Name | Use | Information |
-| ---- | --- | ----------- |
-| [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) | Run Rover Scheduler | |
-| [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) | Control Motor Drivers | |
-| [Nexus 6 Smartphone](https://www.gsmarena.com/motorola_nexus_6-6604.php) | Get GPS coordinates | |
-| 6 x [Motor Driver](https://www.pololu.com/product/2960) | Control wheel motors |(BD65496MUV Single Brushed DC Motor Driver Carrier) |
-| [Voltage Regulator](https://www.digikey.ca/en/products/detail/dfrobot/DFR0379/7087190?utm_adgroup=Evaluation%20Boards%20-%20DC%2FDC%20%26%20AC%2FDC%20(Off-Line)%20SMPS&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Development%20Boards%2C%20Kits%2C%20Programmers_NEW&utm_term=&productid=7087190&gclid=EAIaIQobChMImfifgvLh6QIVeB-tBh32bALaEAQYASABEgJ4ZfD_BwE) | Reduce Dewalt battery voltage | (20W Adjustable DC-DC Buck Converter with Digital Display) DFR0379 |
-| 12V Dewalt Drill Battery | Power wheel motors | |
-| USB Power Bank | Power Arduino | |
-| Webcam | Test video streaming | |
-| Mini-rover arm | Test Schedulers | |
+|Image Num.| Name | Use | Information |
+| -------- | ---- | --- | ----------- |
+| 1 | [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) | Run Rover Scheduler | |
+| 2 | [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) | Control Motor Drivers | |
+| - | [Nexus 6 Smartphone](https://www.gsmarena.com/motorola_nexus_6-6604.php) | Get GPS coordinates | |
+| 3 | 6 x [Motor Driver](https://www.pololu.com/product/2960) | Control wheel motors |(BD65496MUV Single Brushed DC Motor Driver Carrier) |
+| 4 | [Voltage Regulator](https://www.digikey.ca/en/products/detail/dfrobot/DFR0379/7087190?utm_adgroup=Evaluation%20Boards%20-%20DC%2FDC%20%26%20AC%2FDC%20(Off-Line)%20SMPS&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Development%20Boards%2C%20Kits%2C%20Programmers_NEW&utm_term=&productid=7087190&gclid=EAIaIQobChMImfifgvLh6QIVeB-tBh32bALaEAQYASABEgJ4ZfD_BwE) | Reduce Dewalt battery voltage | (20W Adjustable DC-DC Buck Converter with Digital Display) DFR0379 |
+| 5 | 12V Dewalt Drill Battery | Power wheel motors | |
+| - | USB Power Bank | Power Arduino | |
+| - | Webcam | Test video streaming | |
+| - | Mini-rover arm | Test Schedulers | |
 
 # 3. Wiring
 
@@ -62,6 +62,9 @@ Currently, the Runt Rover receives its commands over USB from a laptop. The next
 3. Run the Scheduler on the Runt Rover and Base Station. This is similar to how the competition Rover will be set up.
 
 The Runt Rover's components are taped down to the body, except the Dewalt battery which has its own 3D-printed case. The Mechanical Team is working on designing and printing cases for each component which will attach to the body.
+
+
+![Runt Rover 3D](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/rover_3d.png)
 
 # 5. Setup Instructions
 To do
