@@ -1,4 +1,5 @@
 # Contents
+
 1. [Overview](#1-overview)
 2. [Components](#2-components)
 3. [Wiring](#3-wiring)  
@@ -7,14 +8,15 @@
 3.3. [Power](#33-power)  
 4. [Future Development](#4-future-development)
 5. [Setup Instructions](#5-setup-instructions)
-
 # 1. Overview
-The Runt Rover is the name for the club's mini-rover that is used by the Software Team to test out new features. It has six wheels and can be driven with a joystick.
+The Runt Rover is the name for the club's mini-rover that is used by the Software Team to test out new features. It has six wheels and can be driven with a joystick. 
+ 
+<img width="700" src="https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/runt_rover_photo.jpg">
 
 # 2. Components
-![Runt Rover Labelled](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/runt_rover_diagram.png)  
-
 The Runt Rover will use the following components:
+
+<img width="700" src="https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/runt_rover_diagram.png"><br>
 |Image Num.| Name | Use | Information |
 | -------- | ---- | --- | ----------- |
 | 1 | [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) | Run Rover Scheduler | |
@@ -63,8 +65,7 @@ Currently, the Runt Rover receives its commands over USB from a laptop. The next
 
 The Runt Rover's components are taped down to the body, except the Dewalt battery which has its own 3D-printed case. The Mechanical Team is working on designing and printing cases for each component which will attach to the body.
 
-
-![Runt Rover 3D](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/rover_3d.png)
+<img width="700" src="https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/runt_rover/rover_3d.png">
 
 # 5. Setup Instructions
 To do
