@@ -9,3 +9,7 @@ blah..
 ![Electrical Block Diagram](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/Overview_block_electrical.PNG)
 
 # 2. Electrical Work Update Summer 2020
+1. Battery Decision
+2. Power Protection System
+3. Micro-controller
+4. USB connectors
