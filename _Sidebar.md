@@ -8,7 +8,7 @@
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Computer-Vision)
 
 ### Electrical
-- [Electrical Team Overview](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Overview)
+- [Electrical Team Overview](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Electrical-Team-Overview)
 - [Battery And Power](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Battery-And-Power)
 - [Archive](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Archive)
 
