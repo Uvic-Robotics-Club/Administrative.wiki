@@ -3,7 +3,7 @@
 1. [Electrical System Overview](#1-Electrical-system-overview)
 2. [Electrical Work Update Summer 2020](#2-Electrical-Work-Update-Summer-2020)
 
-#0. Electrical Wiki Readme
+# 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
 This wiki page will contain diagrams and main design decisions. If a new decision for 
 the current build changes and old one, send the old notes to the Archive[link here] page and add a date stamp.
