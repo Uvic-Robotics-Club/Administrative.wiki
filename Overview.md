@@ -15,6 +15,8 @@ For now please use this type of structure for the wiki:
 - add diagrams that are useful for an overview of the current design process for members to easily
 understand the current thought process at a glance
 
+The use of this wiki is to make navigation far less clunky and confusing, especially for new members to find information and understand how different parts are connected and the logic behind design decisions. I found that the drive is clunky and confusing with all the different folders and outdated files in them. I myself would have like this wiki when I joined so I hope it makes the club easier to stay in touch with.
+
 # 1. Electrical System Overview
 blah..
 
