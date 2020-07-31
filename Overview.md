@@ -10,7 +10,7 @@ blah..
 
 # 2. Electrical Work Update Summer 2020
 1. Battery Decision
--[Battery And Power](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Battery-And-Power)
+- [Battery And Power](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Battery-And-Power)
 2. Power Protection System
 3. Micro-controller
 4. USB connectors
