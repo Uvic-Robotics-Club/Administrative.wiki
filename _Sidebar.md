@@ -8,6 +8,7 @@
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Computer-Vision)
 
 ### Electrical
+- [Overview](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Overview)
 
 ### New Members
 - [Introduction](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Introduction)
