@@ -5,4 +5,4 @@
 # 1. Power System Overview
 ![Electrical Block Diagram](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/Overview_block_electrical.PNG)
 
-# 1. Links
+# 2. Links
