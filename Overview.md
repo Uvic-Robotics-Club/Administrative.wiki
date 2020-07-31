@@ -10,6 +10,11 @@ the current build changes and old one, send the old notes to the Archive[link he
 This way only relevant information will be on the wiki and this will hopefully avoid confusion in 
 the future.
 
+For now please use this type of structure for the wiki:
+- post links to drive contents where active discussion and notes are stored under a relevant heading
+- add diagrams that are useful for an overview of the current design process for members to easily
+understand the current thought process at a glance
+
 # 1. Electrical System Overview
 blah..
 
