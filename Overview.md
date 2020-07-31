@@ -6,7 +6,6 @@ This is where the general topics for electrical related things will be posted. W
 
 # 1. Electrical System Overview
 blah..
-![Electrical Block Diagram](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/Overview_block_electrical.PNG)
 
 # 2. Electrical Work Update Summer 2020
 1. Battery Decision
