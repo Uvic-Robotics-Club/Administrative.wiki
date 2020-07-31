@@ -9,6 +9,7 @@
 
 ### Electrical
 - [Overview](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Overview)
+- [Battery And Power](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Battery-And-Power)
 
 ### New Members
 - [Introduction](https://github.com/Uvic-Robotics-Club/Scheduler/wiki/Introduction)
