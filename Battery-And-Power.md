@@ -6,3 +6,4 @@
 ![Electrical Block Diagram](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/Overview_block_electrical.PNG)
 
 # 2. Links
+- [Power Distribution System](https://drive.google.com/drive/folders/1Aao6sBU-PMbGYXEAVVQl-oqVgOAyD7dw)
