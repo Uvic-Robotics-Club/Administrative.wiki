@@ -7,3 +7,4 @@
 
 # 2. Links
 - [Power Distribution System Drive folder](https://drive.google.com/drive/folders/1Aao6sBU-PMbGYXEAVVQl-oqVgOAyD7dw)
+- [Design Discussion]
