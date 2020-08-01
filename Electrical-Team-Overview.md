@@ -19,7 +19,7 @@ understand the current thought process at a glance
 The use of this wiki is to make navigation far less clunky and confusing, especially for new members to find information and understand how different parts are connected and the logic behind design decisions. I found that the drive is clunky and confusing with all the different folders and outdated files in them. I myself would have like this wiki when I joined so I hope it makes the club easier to stay in touch with.
 
 # 1. Electrical System Overview
-blah..
+This will contain block diagrams and over information pertaining to the electrical system at a top level overview
 
 # 2. Electrical Work Update Summer 2020
 1. Battery Decision
