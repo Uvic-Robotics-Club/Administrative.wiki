@@ -2,6 +2,7 @@
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
 1. [Electrical System Overview](#1-Electrical-system-overview)
 2. [Electrical Work Update Summer 2020](#2-Electrical-Work-Update-Summer-2020)
+3. [Links](#3Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -26,3 +27,7 @@ blah..
 2. Power Protection System
 3. Micro-controller
 4. USB connectors
+
+# 3. Links
+- [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
+- [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
