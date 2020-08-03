@@ -2,7 +2,7 @@
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
 1. [Electrical System Overview](#1-Electrical-system-overview)
 2. [Electrical Work Update Summer 2020](#2-Electrical-Work-Update-Summer-2020)
-3. [Links](#3Links)
+3. [Links](#3-Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
