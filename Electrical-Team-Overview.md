@@ -20,6 +20,9 @@ The use of this wiki is to make navigation far less clunky and confusing, especi
 
 # 1. Electrical System Overview
 This will contain block diagrams and other information pertaining to the electrical system at a top level overview.
+## 1.1 Overview Wiring Diagram
+An overview wiring diagram of the robot, including power distribution
+![](https://drive.google.com/drive/u/0/folders/1l68nJUCsvgZZI77yoZulF3CZGBtNIHlS)
 
 # 2. Electrical Work Update Summer 2020
 1. Battery Decision
