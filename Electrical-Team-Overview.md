@@ -21,7 +21,7 @@ The use of this wiki is to make navigation far less clunky and confusing, especi
 # 1. Electrical System Overview
 This will contain block diagrams and other information pertaining to the electrical system at a top level overview.
 ## 1.1 Overview Wiring Diagram
-![](file:///C:/Users/Steven/Documents/Robotics%20Club/Wiki/Wiring%20Diagram.png)
+
 An overview wiring diagram of the robot, including power distribution
 
 
