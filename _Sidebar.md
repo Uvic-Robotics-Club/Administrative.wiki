@@ -10,8 +10,7 @@
 - [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Runt-Rover)
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Computer-Vision)
-- [New Member Tutorial](https://github.com/Uvic-Robotics-Club/Administrative/wiki/New-Member-Tutorial-Issue-Template)
-- [Learning Git Tutorial](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Github-Tutorial-Issue-Template)
+- [Tutorials](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Tutorials)
 
 ### Electrical
 - [Electrical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Electrical-Team-Overview)
