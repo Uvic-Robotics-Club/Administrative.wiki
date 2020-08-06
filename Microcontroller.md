@@ -1,0 +1,1 @@
+Design decision and parameters regarding microcontrollers will be stored here.
