@@ -1,0 +1,1 @@
+This is were miscellaneous components will be organized such as the cameras and USB connectors etc.
