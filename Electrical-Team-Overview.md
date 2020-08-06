@@ -1,8 +1,9 @@
 # Contents 
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
 1. [Electrical System Overview](#1-Electrical-system-overview)
-2. [Electrical Work Update Summer 2020](#2-Electrical-Work-Update-Summer-2020)
-3. [Links](#3-Links)
+2. [Drive Train](#2-Drivetrain)
+3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
+4. [Links](#3-Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -24,8 +25,10 @@ This will contain block diagrams and other information pertaining to the electri
 - https://github.com/Uvic-Robotics-Club/Scheduler/issues/23#issue-672444122
 - An overview wiring diagram of the robot, including power distribution
 
+# 2. Drivetrain
+This is where all work related to the [drivetrain](https://drive.google.com/drive/folders/1opepa7de-_2hH0-_QTkJRKlMxcLS588r) will be stored
 
-# 2. Electrical Work Update Summer 2020
+# 3. Electrical Work Update Summer 2020
 1. Battery Decision
 - [Battery And Power](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Battery-And-Power)
 2. Power Protection System
