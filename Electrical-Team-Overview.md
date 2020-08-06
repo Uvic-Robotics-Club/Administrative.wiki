@@ -26,7 +26,7 @@ This will contain block diagrams and other information pertaining to the electri
 - An overview wiring diagram of the robot, including power distribution
 
 # 2. Drivetrain
-This is where all work related to the [drivetrain](https://drive.google.com/drive/folders/1opepa7de-_2hH0-_QTkJRKlMxcLS588r) will be stored
+This is where all work related to the [drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain) will be stored
 
 # 3. Electrical Work Update Summer 2020
 1. Battery Decision
