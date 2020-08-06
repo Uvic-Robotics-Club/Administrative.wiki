@@ -37,6 +37,8 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 - [Microcontroller](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Microcontroller)
 4. USB connectors
 - [miscellaneous and external devices](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Miscellaneous-sensors-and-external-devices)
+5. Future action
+- look at projects similar to this rover to see what they use as a battery source
 
 # 3. Links
 - [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
