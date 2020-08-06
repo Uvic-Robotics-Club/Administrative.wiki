@@ -32,6 +32,7 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 1. Battery Decision
 - [Battery And Power](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Battery-And-Power)
 2. Power Protection System
+- [Battery And Power](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Battery-And-Power)
 3. Microcontroller
 - [Microcontroller](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Microcontroller)
 4. USB connectors
