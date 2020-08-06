@@ -35,7 +35,7 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 3. Microcontroller
 - [Microcontroller](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Microcontroller)
 4. USB connectors
--[miscellaneous and external devices](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Miscellaneous-sensors-and-external-devices)
+- [miscellaneous and external devices](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Miscellaneous-sensors-and-external-devices)
 
 # 3. Links
 - [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
