@@ -18,6 +18,10 @@
 
 # 3. Aruco Markers
 
+<img height="200" src="https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/software/camera_vision/aruco_marker_example.jpeg">
+<img height="200" src="
+https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/software/camera_vision/aruco_marker_rover.png">
+
 ## 3.1. General info
 
 Each Aruco marker has either a black or white border surrounding the marker and the rest of the marker is divided into a grid. The markers can vary in size from a 4x4 bit marker to a 7x7 bit marker. Each block in the marker is black (0) or white (1) and is used to determine the id of the marker. 
