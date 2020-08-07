@@ -26,7 +26,7 @@ The predefined dictionaries in the opencv aruco module contain a varied amount o
 
 ## 3.2. CIRC info
 
-From the pictures and the videos it looks like the aruco markers are 6x6 bit markers. However, according to the autonomous guidelines on the CIRC website it has stated "For tasks requiring fine waypoint accuracy, identification of objects, or interaction with objects, the waypoint or object will be designated using an Aruco machine vision marker. The size, location, dictionary, and identification number of these markers will be posted along with the detailed task drawings." So you can choose accordingly. 
+From the pictures and the videos it looks like the aruco markers are 6x6 bit markers. However, according to the autonomous guidelines on the CIRC website it has stated "For tasks requiring fine waypoint accuracy, identification of objects, or interaction with objects, the waypoint or object will be designated using an Aruco machine vision marker. The size, location, dictionary, and identification number of these markers will be posted along with the detailed task drawings." So choose the dictionary needed accordingly. 
 
 
 
