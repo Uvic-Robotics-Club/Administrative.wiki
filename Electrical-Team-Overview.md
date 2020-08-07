@@ -42,6 +42,7 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 - look at projects similar to this rover to see what they use as a battery source
 
 # 4. Arm Overview
+[This](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview) is where all the work related to the arm will be stored
 
 # 5. Links
 - [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
