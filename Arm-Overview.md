@@ -1,0 +1,1 @@
+This contains the design information pertaining to the arm itself with regards to wiring, layout, possibly software for the motors etc.
