@@ -1,9 +1,10 @@
 # Contents 
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
-1. [Electrical System Overview](#1-Electrical-system-overview)
+1. [Electrical System Overview](#1-Electrical-System-Overview)
 2. [Drive Train](#2-Drivetrain)
 3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
-4. [Links](#3-Links)
+4. [Arm Overview](#4-Arm-Overview)
+5. [Links](#5-Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -40,7 +41,9 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 5. Future action
 - look at projects similar to this rover to see what they use as a battery source
 
-# 3. Links
+# 4. Arm Overview
+
+# 5. Links
 - [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
 - [Component order list drive folder](https://drive.google.com/drive/folders/17kpz5-fss3WozSwJ4EaVmpSdtZ-sCgN8) this is the document to add new parts that we want to order with a link to where they are found
