@@ -3,9 +3,9 @@
 1.1. [Install with Visual Studio](#11-install-with-visual-studio)  
 1.2. [Install Extra Modules](#12-install-extra-modules) 
 2. [Hardware](#-hardware)
-3. [Aruco Markers](#3-aruco)
-3.1. [General info](#13-general-info)
-3.2. [CIRC info](#14-circ-info)
+3. [Aruco Markers](#3-aruco)  
+3.1. [General info](#13-general-info)  
+3.2. [CIRC info](#14-circ-info)  
 
 # 1. OpenCV
 
