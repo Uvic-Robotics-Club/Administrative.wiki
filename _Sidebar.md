@@ -5,6 +5,9 @@
 - [CIRC](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Canadian-International-Rover-Challenge)
 - [Slack](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Slack)
 
+### General
+- [Rover Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Rover-Overview)
+
 ### Software
 - [System Diagrams](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
 - [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
