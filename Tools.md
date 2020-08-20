@@ -9,12 +9,13 @@
 
 # 2. All Teams
 * [Microsoft Azure Dev Tools for Teaching](https://imagine.engr.uvic.ca/access/): Has many free Windows 10 and 8 licenses as well as some other programs.
-* [Microsoft Office 365](https://www.microsoft.com/en-ca/education/products/office): has programs like Word, Excel, Powerpoint.
+* [Microsoft Office 365](https://www.microsoft.com/en-ca/education/products/office): has programs like Word, Excel, Powerpoint. https://onlineservices.uvic.ca/
+
 
 # 3. Software Team
 * [Github Student Developer Pack](https://education.github.com/pack#offers): Your Github account also gets upgraded to Pro level.
 * [JetBrains](https://www.jetbrains.com/): Has IDE for Python and C++
-* [UVic Web Hosting](https://www.uvic.ca/systems/services/web/webhosting-students/index.php)
+* [UVic Web Hosting](https://www.uvic.ca/systems/services/web/webhosting-students/index.php) Free student web hosting service
 
 # 4. Electrical Team
 
