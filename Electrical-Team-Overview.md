@@ -25,7 +25,9 @@ The use of this wiki is to make navigation far less clunky and confusing, especi
 This will contain block diagrams and other information pertaining to the electrical system at a top level overview.
 ## 1.1 Overview Wiring Diagram
 ![System Overview](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/System_Overview.PNG)
-An overview wiring diagram of the robot, including power distribution
+_An old electrical block diagram for the system with the power system and micro controller layout will be updated to reflect design changes_
+
+[Link to diagram file to update when needed](https://drive.google.com/file/d/1Fu3uRRltC3xhZLvgtYhmV2l1GkE0Vu-y/view?usp=sharing)
 
 # 2. Drivetrain
 This is where all work related to the [drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain) will be stored
