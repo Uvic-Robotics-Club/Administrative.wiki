@@ -5,7 +5,7 @@
 3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
 4. [Arm Overview](#4-Arm-Overview)
 5. [Fall 2020 Status](#5-Fall-2020-Status)
-6. [Links](Links)
+6. [Links](#6-Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
