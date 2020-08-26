@@ -47,4 +47,4 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 # 5. Links
 - [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
-- [Component order list drive folder](https://drive.google.com/drive/folders/17kpz5-fss3WozSwJ4EaVmpSdtZ-sCgN8) this is the document to add new parts that we want to order with a link to where they are found
+- [Component order list](https://docs.google.com/spreadsheets/d/1Xy-jlrHueQdzFdEe26TlnnoYjkyM97GXvOiW-R4PnSo/edit?usp=sharing) this is the document to add new parts that we want to order with a link to where they are found
