@@ -3,8 +3,7 @@
 2. [Links](#2-Links)
 
 # 1. Power System Overview
-Note: all links in this page are located in the [Power Distribution System Drive folder](https://drive.google.com/drive/folders/1Aao6sBU-PMbGYXEAVVQl-oqVgOAyD7dw)
-
+Note: all links in this page are located in the Power Distribution System Drive folder
 The power system block diagram as of Summer 2020
 
 ![Electrical Block Diagram](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/Overview_block_electrical.PNG)
