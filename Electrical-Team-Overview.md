@@ -51,7 +51,8 @@ Tasks:
 - maybe physically hold it in place while active as this theoretically could be max current
 2. Mechanical lock on stepper motors to stop idle current draw desgin
 - confirm if still needed
-
+3. Find a battery or design and test a battery ourselves using cells
+- Charlie (and Bryce?) have some knowledge on this
 
 # 6. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
