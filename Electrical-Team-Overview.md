@@ -4,7 +4,8 @@
 2. [Drive Train](#2-Drivetrain)
 3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
 4. [Arm Overview](#4-Arm-Overview)
-5. [Links](#5-Links)
+5. [Fall 2020 Status] (#5-Fall-2020-Status)
+ [Links](Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -44,6 +45,8 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 # 4. Arm Overview
 [This](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview) is where all the work related to the arm will be stored
 
-# 5. Links
+# 5. Fall 2020 Status
+
+# Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
 - [Component order list](https://docs.google.com/spreadsheets/d/1Xy-jlrHueQdzFdEe26TlnnoYjkyM97GXvOiW-R4PnSo/edit?usp=sharing) this is the document to add new parts that we want to order with a link to where they are found
