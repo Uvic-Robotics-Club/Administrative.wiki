@@ -45,6 +45,5 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 [This](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview) is where all the work related to the arm will be stored
 
 # 5. Links
-- [Uvic Robotics Club Design ](https://drive.google.com/drive/folders/0B5_q5IAluegjbFZNNHl1aXRyRDA?usp=sharing) (google drive)
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
 - [Component order list](https://docs.google.com/spreadsheets/d/1Xy-jlrHueQdzFdEe26TlnnoYjkyM97GXvOiW-R4PnSo/edit?usp=sharing) this is the document to add new parts that we want to order with a link to where they are found
