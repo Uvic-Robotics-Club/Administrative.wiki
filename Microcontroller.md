@@ -16,6 +16,6 @@ Now the 2 Arduinos have been proposed to be consolidated into a single Arduino M
 
 Where was the arduino supposed to be used now? refresh me...
 
-I remember topic about the Mega doing the calculations and an Arduino acting like a breakout board aka:
-- Mega output signals (pins) -> Arduino inputs these same signals (pins) -> Arduino sends correct signal to motor that needs it
+I remember topic about the Pi doing the calculations and the Mega acting like a breakout board aka:
+- Pi output signals (pins) -> Mega inputs these same signals (pins) -> Mega sends correct signal to motor that needs it
 - I think the plan might be replacing the 2x nano and 2x Sparkfun MCU boards from the block diagram on the main Electrical page with the single Mega.
