@@ -26,6 +26,7 @@ This will contain block diagrams and other information pertaining to the electri
 ## 1.1 Overview Wiring Diagram
 ![System Overview](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/System_Overview.PNG)
 _An old electrical block diagram for the system with the power system and micro controller layout will be updated to reflect design changes_
+* 12v and 5v regulator are changing, trying a design with H-bridges
 
 [Link to diagram file to update when needed](https://drive.google.com/file/d/1Fu3uRRltC3xhZLvgtYhmV2l1GkE0Vu-y/view?usp=sharing)
 
