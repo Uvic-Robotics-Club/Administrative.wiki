@@ -4,6 +4,7 @@
 2. [Drive Train](#2-Drivetrain)
 3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
 4. [Arm Overview](#4-Arm-Overview)
+44. [Physical Chassis](#44-Physical-Chassis)
 5. [Fall 2020 Status](#5-Fall-2020-Status)
 6. [Discussion Needed](#6-Discussion-Needed)
 7. [Links](#7-Links)
@@ -48,6 +49,9 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 
 # 4. Arm Overview
 [This](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview) is where all the work related to the arm will be stored
+
+# 44. Physical Chassis
+- Reference ground for the 3 or 5 V electronics, I think it was suggested to use a screw before
 
 # 5. Fall 2020 Status
 Tasks:
