@@ -68,7 +68,7 @@ Tasks:
 # 6. Discussion Needed
 - Was the H-Bridge design for the 12V protection or drivetrain I forget...
 - What was the plan for the drive trains?
-- Charlie add comments for setting up your personal protection devices and provide a description for what we can use them for/ links to where you buy from
+- Charlie add comments for setting up your personal protection devices and provide a description for what we can use them for/ links to where you buy from (this can be a project for someone if they want to set up a simple circuit :))
  
 # 7. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
