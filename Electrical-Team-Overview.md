@@ -56,6 +56,8 @@ Tasks:
 - confirm if still needed
 3. Find a battery or design and test a battery ourselves using cells
 - Charlie (and Bryce?) have some knowledge on this
+4. Replace the 12v board with the custom design using H-bridges and buck converter
+5. 5v Board I believe is ok as is
 
 # 6. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
