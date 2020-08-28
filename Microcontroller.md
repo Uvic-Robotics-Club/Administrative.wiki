@@ -8,7 +8,7 @@ Design decision and parameters regarding microcontrollers will be stored here.
 To control the motors (3 stepper, 2 Linear Actuators, Single large DC) an Arduino Mega has been decided to be used
 Current plan is to validate if the above is the case before moving forward.
 
-Original idea was to have 2 Arduinos to control the 2 systems:
+Original idea was to have 2 Arduinos + 2 Sparkfun boards to control the 2 systems:
 1. the arm rotation and claw movement
 2. the base wheels
 
