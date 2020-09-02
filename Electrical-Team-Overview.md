@@ -69,6 +69,10 @@ Tasks:
 - Was the H-Bridge design for the 12V protection or drivetrain I forget...
 - What was the plan for the drive trains?
 - Charlie add comments for setting up your personal protection devices and provide a description for what we can use them for/ links to where you buy from (this can be a project for someone if they want to set up a simple circuit :))
+- How many USB connectors are needed?
+(1-2) for decision on micro controller, (2) for 2x cameras = min 4 needed @ 0.5A for USB type 1&2 and 0.9A for USB type 3
+So ~ 0.36A draw for USB worst case
+
  
 # 7. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
