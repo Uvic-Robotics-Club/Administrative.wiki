@@ -1,0 +1,1 @@
+This will contain various concepts that are useful to know for designing the rover.
