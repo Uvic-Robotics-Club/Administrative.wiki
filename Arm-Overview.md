@@ -1,1 +1,4 @@
 This contains the design information pertaining to the arm itself with regards to wiring, layout, possibly software for the motors etc.
+
+![Arm connections](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/Arm_Connections.PNG)
+_Current diagram for the arm connections from the Arm section in the drive._
