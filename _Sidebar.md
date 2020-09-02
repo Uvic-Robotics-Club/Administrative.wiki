@@ -21,6 +21,7 @@
 - [Battery And Power](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Battery-And-Power)
 - [Robot Arm](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview)
 - [Microcontroller](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Microcontroller)
+- [Drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain)
 - [Miscellaneous sensors and external devices](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Miscellaneous-sensors-and-external-devices)
 - [Archive](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Archive)
 
