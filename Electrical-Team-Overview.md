@@ -75,6 +75,7 @@ So ~ 0.36A draw for USB worst case
 - How many buck converters are needed?
 2 for the 5v regulation system and 2 for the 12v regulation system. 
 Is it necessary to provide additional cooling for them?
+- The battery protection board (BMS) goes directly in front of the battery right?
  
 # 7. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
