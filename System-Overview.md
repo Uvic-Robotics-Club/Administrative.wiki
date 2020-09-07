@@ -1,5 +1,5 @@
 # Contents 
-1. [Information Flow Diagram](#2-information-flow-diagram)
+1. [Information Flow Diagram](#1-information-flow-diagram)
 
 # 1. Information Flow Diagram
 The information flow diagram shows how data will flow from the Base Station to the Rover and vice versa.
