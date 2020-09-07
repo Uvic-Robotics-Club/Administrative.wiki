@@ -15,9 +15,10 @@
 # 3. Software Team
 * [Github Student Developer Pack](https://education.github.com/pack#offers): Your Github account also gets upgraded to Pro level.
 * [JetBrains](https://www.jetbrains.com/): Has IDE for Python and C++
-* [UVic Web Hosting](https://www.uvic.ca/systems/services/web/webhosting-students/index.php) Free student web hosting service
+* [UVic Web Hosting](https://www.uvic.ca/systems/services/web/webhosting-students/index.php): Free student web hosting service.
 
 # 4. Electrical Team
+* [KiCad](https://kicad-pcb.org/): CAD program for creating electrical schematics.
 
 # 5. Mechanical Team
 * [Solidworks](https://sworks.engr.uvic.ca/): Is a CAD program that can be used for 3D printing.
