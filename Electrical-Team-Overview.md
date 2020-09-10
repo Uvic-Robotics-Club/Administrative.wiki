@@ -1,13 +1,13 @@
 # Contents 
-* [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
-* [Electrical System Overview](#1-Electrical-System-Overview)
+0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
+1. [Electrical System Overview](#1-Electrical-System-Overview)
 2. [Drive Train](#2-Drivetrain)
 3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
 4. [Arm Overview](#4-Arm-Overview)
-44. [Physical Chassis](#44-Physical-Chassis)
-5. [Fall 2020 Status](#5-Fall-2020-Status)
-6. [Discussion Needed](#6-Discussion-Needed)
-7. [Links](#7-Links)
+5. [Physical Chassis](#44-Physical-Chassis)
+6. [Fall 2020 Status](#5-Fall-2020-Status)
+7. [Discussion Needed](#6-Discussion-Needed)
+8. [Links](#7-Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -53,10 +53,10 @@ This is where all work related to the [drivetrain](https://github.com/Uvic-Robot
 # 4. Arm Overview
 [This](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview) is where all the work related to the arm will be stored
 
-# 44. Physical Chassis
+# 5. Physical Chassis
 - Reference ground for the 3 or 5 V electronics, I think it was suggested to use a screw before
 
-# 5. Fall 2020 Status
+# 6. Fall 2020 Status
 Tasks:
 1. Test motors for current draw
 - maybe physically hold it in place while active as this theoretically could be max current
@@ -68,7 +68,7 @@ Tasks:
 5. 5v Board I believe is ok as is
 6. Discuss finding a new large DC motor (rotating the base) as it is likely the current one has been burned out
 
-# 6. Discussion Needed
+# 7. Discussion Needed
 - Was the H-Bridge design for the 12V protection or drivetrain I forget...
 - What was the plan for the drive trains?
 - Charlie add comments for setting up your personal protection devices and provide a description for what we can use them for/ links to where you buy from (this can be a project for someone if they want to set up a simple circuit :))
@@ -80,6 +80,6 @@ So ~ 0.36A draw for USB worst case
 Is it necessary to provide additional cooling for them?
 - The battery protection board (BMS) goes directly in front of the battery right?
  
-# 7. Links
+# 8. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
 - [Component order list](https://docs.google.com/spreadsheets/d/1Xy-jlrHueQdzFdEe26TlnnoYjkyM97GXvOiW-R4PnSo/edit?usp=sharing) this is the document to add new parts that we want to order with a link to where they are found
