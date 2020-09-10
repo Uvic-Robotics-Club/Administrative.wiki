@@ -5,3 +5,5 @@ Drivetrain board is being investigated as an H-bridge circuit solution that Kurt
 
 # Motors
 What motors are used on the drivetrain?
+
+The 'Driver' is currently being investigated as some custom H-bridge solution
