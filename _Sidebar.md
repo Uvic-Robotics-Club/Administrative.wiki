@@ -5,7 +5,6 @@
 - [CIRC](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Canadian-International-Rover-Challenge)
 - [Slack](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Slack)
 - [Tools](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Tools)
-- [Example](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Github-Tutorial)
 
 ### General
 - [Rover Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Rover-Overview)
