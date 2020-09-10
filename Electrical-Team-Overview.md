@@ -39,7 +39,7 @@ _The current Rover Pinout diagram_
 # 2. Drivetrain
 This is where all work related to the [drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain) will be stored
 
-#3. H-Bridges
+# 3. H-Bridges
 Find a proposed 8-36 V  tolerant H-Bridge Circuit [H-Bridge|here]
 
 # 4. Electrical Work Update Summer 2020
