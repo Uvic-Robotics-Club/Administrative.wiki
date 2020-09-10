@@ -1,6 +1,6 @@
 # Contents 
-0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
-1. [Electrical System Overview](#1-Electrical-System-Overview)
+* [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
+* [Electrical System Overview](#1-Electrical-System-Overview)
 2. [Drive Train](#2-Drivetrain)
 3. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
 4. [Arm Overview](#4-Arm-Overview)
