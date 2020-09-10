@@ -2,13 +2,13 @@
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
 1. [Electrical System Overview](#1-Electrical-System-Overview)
 2. [Drive Train](#2-Drivetrain)
-3. H-Bridge
-4. [Electrical Work Update Summer 2020](#3-Electrical-Work-Update-Summer-2020)
-5. [Arm Overview](#4-Arm-Overview)
-6. [Physical Chassis](#44-Physical-Chassis)
-7. [Fall 2020 Status](#5-Fall-2020-Status)
-8. [Discussion Needed](#6-Discussion-Needed)
-9. [Links](#7-Links)
+3. [H-Bridges](#2-H-Bridges)
+4. [Electrical Work Update Summer 2020](#4-Electrical-Work-Update-Summer-2020)
+5. [Arm Overview](#5-Arm-Overview)
+6. [Physical Chassis](#6-Physical-Chassis)
+7. [Fall 2020 Status](#7-Fall-2020-Status)
+8. [Discussion Needed](#8-Discussion-Needed)
+9. [Links](#9-Links)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
