@@ -2,7 +2,7 @@
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
 1. [Electrical System Overview](#1-Electrical-System-Overview)
 2. [Drive Train](#2-Drivetrain)
-3. [H-Bridges](#2-H-Bridges)
+3. [H-Bridges](#3-H-Bridges)
 4. [Electrical Work Update Summer 2020](#4-Electrical-Work-Update-Summer-2020)
 5. [Arm Overview](#5-Arm-Overview)
 6. [Physical Chassis](#6-Physical-Chassis)
@@ -40,7 +40,7 @@ _The current Rover Pinout diagram_
 This is where all work related to the [drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain) will be stored
 
 # 3. H-Bridges
-Find a proposed 8-36 V  tolerant H-Bridge Circuit ][H-Bridges]](here)
+Find a proposed 8-36 V 5A tolerant H-Bridge Circuit [[H-Bridges]](here)
 
 # 4. Electrical Work Update Summer 2020
 1. Battery Decision
