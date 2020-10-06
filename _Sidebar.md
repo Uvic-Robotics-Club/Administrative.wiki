@@ -32,5 +32,5 @@
 - [Robotic Arm](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Robotic-Arm)
 - [Suspension](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Suspension)
 - [Drivetrain System](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain-System)
-- [Wheel]()
+- [Wheel Design](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Wheel-Design)
 - [Chassis & Accessories]()
