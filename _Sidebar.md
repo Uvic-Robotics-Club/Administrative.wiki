@@ -27,7 +27,7 @@
 - [Archive](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Archive)
 
 ### Mechanical
-- [Mechanical Team Overview]
+- [Mechanical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Mechanical-Team-Overview)
 - [Projects & Timeline]
 - [Robotic Arm]
 - [Suspension]
