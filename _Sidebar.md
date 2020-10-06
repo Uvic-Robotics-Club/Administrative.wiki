@@ -30,7 +30,7 @@
 - [Mechanical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Mechanical-Team-Overview)
 - [Projects & Timeline](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Projects-&-Timeline)
 - [Robotic Arm](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Robotic-Arm)
-- [Suspension]()
+- [Suspension](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Suspension)
 - [Drivetrain]()
 - [Wheel]()
 - [Chassis & Accessories]()
