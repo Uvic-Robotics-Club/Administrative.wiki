@@ -29,7 +29,7 @@
 ### Mechanical
 - [Mechanical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Mechanical-Team-Overview)
 - [Projects & Timeline](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Projects-&-Timeline)
-- [Robotic Arm]()
+- [Robotic Arm](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Robotic-Arm)
 - [Suspension]()
 - [Drivetrain]()
 - [Wheel]()
