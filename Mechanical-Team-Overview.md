@@ -5,12 +5,12 @@ All our projects are currently organized on our Google Drive Folder:
 
 Currently due to the COVID-19 Pandemic, we are working on our projects from home and conducting bi-weekly meetings via Zoom.
 
-* Projects & Timeline
-* Robotic Arm
-* Suspension
-* Drivetrain System
-* Wheel Design
-* Chassis & Accessories
+* [Projects & Timeline](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Projects-&-Timeline)
+* [Robotic Arm](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Robotic-Arm)
+* [Suspension](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Suspension)
+* [Drivetrain System](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain-System)
+* [Wheel Design](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Wheel-Design)
+* [Chassis & Accessories](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Chassis-&-Accessories)
 
 ## Zoom Meeting Information
 Meetings are bi-weekly on Saturday at 5:30PM. 
