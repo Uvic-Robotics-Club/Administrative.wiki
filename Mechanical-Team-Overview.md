@@ -5,7 +5,9 @@ All our projects are currently organized on our Google Drive Folder:
 
 Currently due to the COVID-19 Pandemic, we are working on our projects from home and conducting bi-weekly meetings via Zoom.
 
-1. 
+* Projects & Timeline
+* Robotic Arm
+* Suspension
 
 ## Zoom Meeting Information
 Meetings are bi-weekly on Saturday at 5:30PM. 
