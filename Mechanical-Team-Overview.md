@@ -5,9 +5,9 @@ All our projects are currently organized on our Google Drive Folder:
 
 Currently due to the COVID-19 Pandemic, we are working on our projects from home and conducting bi-weekly meetings via Zoom.
 
+## Zoom Meeting Information
+Meetings are bi-weekly on Saturday at 5:30PM. 
 
-
-# Zoom Meeting Information
 Join Zoom Meeting
 https://uvic.zoom.us/j/2195036310?pwd=WEROdjlWUVFYNm5rZlF3RUlpRW02UT09
 
