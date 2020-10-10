@@ -8,6 +8,9 @@ Currently due to the COVID-19 Pandemic, we are working on our projects from home
 * Projects & Timeline
 * Robotic Arm
 * Suspension
+* Drivetrain System
+* Wheel Design
+* Chassis & Accessories
 
 ## Zoom Meeting Information
 Meetings are bi-weekly on Saturday at 5:30PM. 
