@@ -40,7 +40,7 @@ _The current Rover Pinout diagram_
 This is where all work related to the [drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain) will be stored
 
 # 3. H-Bridges
-Find a proposed 8-36 V 60A tolerant H-Bridge Circuit [[here]](H-Bridges)
+Currently, the electrical team is designing custom H-bridges for the DC motors in the base and arm of the rover [H-bridge](https://drive.google.com/drive/folders/1ed6n7545uJat1UMME45FoMKGFkKC1W4G). For the upcoming 2021 Canadian International Rover Competition, the electrical team plans to use the Cytron MD10C to drive the motors.
 
 # 4. Electrical Work Update Summer 2020
 1. Battery Decision
