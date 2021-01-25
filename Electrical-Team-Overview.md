@@ -60,30 +60,15 @@ Currently, the electrical team is designing custom H-bridges for the DC motors i
 # 6. Physical Chassis
 - Reference ground for the 3 or 5 V electronics, I think it was suggested to use a screw before
 
-# 7. Fall 2020 Status
+# 7. Winter 2021
 Tasks:
-1. Test motors for current draw
-- maybe physically hold it in place while active as this theoretically could be max current
-2. Mechanical lock on stepper motors to stop idle current draw desgin
-- confirm if still needed
-3. Find a battery or design and test a battery ourselves using cells
-- Charlie (and Bryce?) have some knowledge on this
-4. Replace the 12v board with the custom design using H-bridges and buck converter
-5. 5v Board I believe is ok as is
-6. Discuss finding a new large DC motor (rotating the base) as it is likely the current one has been burned out
-
-# 8. Discussion Needed
-- Was the H-Bridge design for the 12V protection or drivetrain I forget...
-- What was the plan for the drive trains?
-- Charlie add comments for setting up your personal protection devices and provide a description for what we can use them for/ links to where you buy from (this can be a project for someone if they want to set up a simple circuit :))
-- How many USB connectors are needed?
-(1-2) for decision on micro controller, (2) for 2x cameras = min 4 needed @ 0.5A for USB type 1&2 and 0.9A for USB type 3
-So ~ 0.36A draw for USB worst case
-- How many buck converters are needed?
-2 for the 5v regulation system and 2 for the 12v regulation system. 
-Is it necessary to provide additional cooling for them?
-- The battery protection board (BMS) goes directly in front of the battery right?
+1. Test Motor drivers and motors to find max current
+2. Insert Battery Management System to regulate voltage in rover:
+- Add 5v buck convertor for Control systems
+- Add 12v buck convertor for motor systems
+3. Find Battery to power rover (Lithium ion batteries 24-36v)
+4. Connect Raspberry Pi to Arduino Mega's via I2C or a USB ports 
  
-# 9. Links
+# 8. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
 - [Component order list](https://docs.google.com/spreadsheets/d/1Xy-jlrHueQdzFdEe26TlnnoYjkyM97GXvOiW-R4PnSo/edit?usp=sharing) this is the document to add new parts that we want to order with a link to where they are found
