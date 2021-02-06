@@ -24,7 +24,7 @@
 - [Drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain)
 - [Miscellaneous sensors and external devices](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Miscellaneous-sensors-and-external-devices)
 - [Useful Electrical Background Knowledge](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Useful-electrical-Background-Knowledge)
-- [Archive](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Tutorials)
+- [Tutorials](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Tutorials)
 - [Archive](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Archive)
 ### Mechanical
 - [Mechanical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Mechanical-Team-Overview)
