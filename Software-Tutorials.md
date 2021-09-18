@@ -94,10 +94,12 @@ Now, you will have a solid grasp of how to interact and contribute to Github rep
 - [ ] 2. Create a branch
 - [ ] 3. Commit some text
 - [ ] 4. Push your changes
-- [ ] 5. Create a pull request with @s-sparrow as a reviewer
+- [ ] 5. Create a pull request with @JoshuaGabriel as a reviewer
 * _Note: Typically, at this point, on this current 'Learn to use Git' issue you would click on 'Linked pull requests' in the sidebar and link the pull request to this issue so that we can keep track of them. However, that step can't be done here because your pull request is in the 'Test' repository, while the 'Learn to us Git' issue is in the 'Tutorials' repository._
 - [ ] 6. After your reviewer has accepted your pull request, you can merge it to the master branch
 
 If you are confused about any of these tasks, then you are likely not the only one! Provide feedback to @s-sparrow.
 
 In a future issue, we will discuss how to create _good_ git commits! :)
+
+This tutorial was made by @s-sparrow, Software lead 2019-2020
