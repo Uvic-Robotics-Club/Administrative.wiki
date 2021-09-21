@@ -10,6 +10,7 @@
 - [Rover Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Rover-Overview)
 
 ### Software
+- [VM Ubuntu 20.04 Installation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/VM-Ubuntu-20.04-with-ROS-pre-installed)
 - [System Diagrams](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
 - [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Runt-Rover)
