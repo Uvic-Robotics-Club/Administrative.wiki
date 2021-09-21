@@ -11,12 +11,12 @@
 
 ### Software
 - [VM Ubuntu 20.04 Installation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/VM-Ubuntu-20.04-with-ROS-pre-installed)
-- [System Diagrams](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
-- [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
+- [ROS on Rasberry Pi](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Setting-up-ROS-environment-on-Rasberry-Pi-3b-)
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Runt-Rover)
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Computer-Vision)
-- [ROS on Rasberry Pi](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Setting-up-ROS-environment-on-Rasberry-Pi-3b-)
 - [Tutorials](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Tutorials)
+- [System Diagrams (deprecated)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
+- [Scheduler Documentation (deprecated)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
 
 ### Electrical
 - [Electrical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Electrical-Team-Overview)
