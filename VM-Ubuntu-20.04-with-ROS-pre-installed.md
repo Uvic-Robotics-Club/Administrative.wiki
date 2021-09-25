@@ -2,7 +2,7 @@ This tutorial is intended for members who want to setup a VM from scratch to dev
 
 ## Step 1 
 
-Download [Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads). Feel free to download the latest version which  in this screenshot is version 6.1.26 (as of September 24th, 2021).
+Download [Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads). Feel free to download the latest version which  in this screenshot is version 6.1.26 (_as of September 24th, 2021_).
 
 ## Step 2
 
