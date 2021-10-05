@@ -63,9 +63,9 @@ Currently, the Runt Rover receives its commands over USB from a laptop. The next
 2. Set up the Pi to receive commands remotely over WiFi from the Base Station laptop. The Runt Rover is no longer tethered by a USB cable.
 3. Run the Scheduler on the Runt Rover and Base Station. This is similar to how the competition Rover will be set up.
 
-The Runt Rover's components are taped down to the body, except the Dewalt battery which has its own 3D-printed case. The Mechanical Team is working on designing and printing cases for each component which will attach to the body.
+The Runt Rover's components are taped down to the body, except the Dewalt battery which has its own 3D-printed case. The Mechanical Team is working on designing and printing cases for each component that will attach to the body.
 
 <img width="700" src="https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/software/runt_rover/rover_3d.png">
 
 # 5. Setup Instructions
-To do
+Currently, the instructions to run the runt rover is inside the ROS-runt-rover repository
