@@ -21,7 +21,6 @@ The Runt Rover will use the following components:
 | -------- | ---- | --- | ----------- |
 | 1 | [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) | Run Rover Scheduler | |
 | 2 | [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) | Control Motor Drivers | |
-| - | [Nexus 6 Smartphone](https://www.gsmarena.com/motorola_nexus_6-6604.php) | Get GPS coordinates | |
 | 3 | 6 x [Motor Driver](https://www.pololu.com/product/2960) | Control wheel motors |(BD65496MUV Single Brushed DC Motor Driver Carrier) |
 | 4 | [Voltage Regulator](https://www.digikey.ca/en/products/detail/dfrobot/DFR0379/7087190?utm_adgroup=Evaluation%20Boards%20-%20DC%2FDC%20%26%20AC%2FDC%20(Off-Line)%20SMPS&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Development%20Boards%2C%20Kits%2C%20Programmers_NEW&utm_term=&productid=7087190&gclid=EAIaIQobChMImfifgvLh6QIVeB-tBh32bALaEAQYASABEgJ4ZfD_BwE) | Reduce Dewalt battery voltage | (20W Adjustable DC-DC Buck Converter with Digital Display) DFR0379 |
 | 5 | 12V Dewalt Drill Battery | Power wheel motors | |
@@ -59,9 +58,10 @@ The Dewalt battery will power the motors for each wheel. The USB Power bank will
 
 # 4. Future Development
 Currently, the Runt Rover receives its commands over USB from a laptop. The next steps in development are:
-1. Put Raspberry Pi on rover and plug the Joystick into the Pi. At this step, the Runt Rover is still tethered by a USB cable.
-2. Set up the Pi to receive commands remotely over WiFi from the Base Station laptop. The Runt Rover is no longer tethered by a USB cable.
-3. Run the Scheduler on the Runt Rover and Base Station. This is similar to how the competition Rover will be set up.
+1. Put Raspberry Pi on the rover and set up the Pi to receive commands over WiFi from a laptop
+2. Integrate the JXD S192 Controller to interface with the rover
+3. Attach the camera onto the onboard Rasberry Pi to have access to camera feed
+4. Attach on an imu 
 
 The Runt Rover's components are taped down to the body, except the Dewalt battery which has its own 3D-printed case. The Mechanical Team is working on designing and printing cases for each component that will attach to the body.
 
