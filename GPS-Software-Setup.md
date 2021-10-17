@@ -2,12 +2,15 @@
 
 # Device
 
-For capturing 
+For capturing GPS coordinates and additional data, we are currently using the [Ultimate GPS CP2104 USB Module](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4279/10263862). This version allows us to connect the module to a computer (such as a Raspberry PI) with only a Micro-USB to USB cable. This module shall thus be installed by connecting it to the Raspberry Pi for runtime operations.
 
 # Software Setup
 
 
 # Testing
+
+
+The following code was taken from [a tutorial on setting up this GPS module](https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-your-gps):
 
 ```python
 import gps
