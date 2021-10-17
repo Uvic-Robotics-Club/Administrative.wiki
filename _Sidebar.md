@@ -11,6 +11,7 @@
 
 ### Software
 - [VM Ubuntu 20.04 Installation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/VM-Ubuntu-20.04-with-ROS-pre-installed)
+- [GPS Software Setup](https://github.com/Uvic-Robotics-Club/Administrative/wiki/GPS-Software-Setup)
 - [ROS on Rasberry Pi](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Setting-up-ROS-environment-on-Rasberry-Pi-3b-)
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Runt-Rover)
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Computer-Vision)
