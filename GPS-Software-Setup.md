@@ -9,7 +9,7 @@ For capturing
 
 # Testing
 
-`
+```python
 import gps
 
 # Listen on port 2947 (gpsd) of localhost
@@ -32,4 +32,4 @@ while True:
     except StopIteration:
         session = None
         print("GPSD has terminated")
-`
+```
