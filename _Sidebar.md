@@ -16,8 +16,8 @@
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Runt-Rover)
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Computer-Vision)
 - [Tutorials](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Tutorials)
-- [System Diagrams (deprecated)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
-- [Scheduler Documentation (deprecated)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
+- [(DEPRECATED) System Diagrams](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
+- [(DEPRECATED) Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
 
 ### Electrical
 - [Electrical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Electrical-Team-Overview)
