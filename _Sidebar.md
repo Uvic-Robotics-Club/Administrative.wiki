@@ -10,6 +10,7 @@
 - [Rover Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Rover-Overview)
 
 ### Software
+- [Base Station to Rover Comms System Design Doc (v0.1)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Requirements-&-Design-Specification-Document-for-Base-station-to-Rover-Communications-System)
 - [VM Ubuntu 20.04 Installation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/VM-Ubuntu-20.04-with-ROS-pre-installed)
 - [GPS Software Setup](https://github.com/Uvic-Robotics-Club/Administrative/wiki/GPS-Software-Setup)
 - [ROS on Rasberry Pi](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Setting-up-ROS-environment-on-Rasberry-Pi-3b-)
