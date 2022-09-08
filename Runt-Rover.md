@@ -9,7 +9,7 @@
 4. [Future Development](#4-future-development)
 5. [Setup Instructions](#5-setup-instructions)
 # 1. Overview
-The Runt Rover is the name for the club's mini-rover that is used by the Software Team to test out new features. It has six wheels and can be driven with a joystick. 
+The Runt Rover is the name for the club's mini-rover that is used by the Software Team to test out new features. It has six wheels and can be driven with a joystick. Code to run runt_rover lives inside the ROS-Rover Repository
  
 <img width="700" src="https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/software/runt_rover/runt_rover_photo.jpg">
 
