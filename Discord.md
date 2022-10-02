@@ -3,7 +3,7 @@
 2. [Steps](#2-steps)
 
 # 1. Background
-Each team of the Robotics Club uses [Slack](https://slack.com/intl/en-ca/) to supplement the weekly in-person meetings.
+Each team of the Robotics Club uses [Discord](https://slack.com/intl/en-ca/) to supplement the weekly in-person meetings.
 
 # 2. Steps
 1. Download [Slack](https://slack.com/intl/en-ca/)
