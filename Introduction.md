@@ -10,13 +10,13 @@ Welcome to the UVic Robotics Club wiki! This is a place where team members can c
 
 # 2. Teams
 
-UVic Robotics is lead by Greg and is split up into several different teams:
+UVic Robotics is lead by Steven and is split up into several different teams:
 
-* The **business team**, lead by Nevi, manages club funds, reaches out to sponsors, creates graphics, and creates a strong social media presence.
-* The **electrical team**, lead by Steven, designs, constructs, and tests the electrical hardware that allows our rover to run. Some current projects involve the rover's battery, microcontroller communications, and motor control.
-* The **mechanical team**, lead by Lawrence, designs and builds the body, arm, and drivetrain of the rover. This can range from designing and 3D printing parts, to building them in the machine shop.
-* The **science team** designs a game plan for the CIRC Land Speculation task which involves surveying an area of land to evaluate it for temporary or long-term settlements. This will be done through detecting mineral resources, analyzing the soil for water and nutrients, and looking for anything else with scientific potential. After these results are collected, a development plan is created with recommendations for evacuation, resettlement, and long-term development.
-* The **software team**, lead by Sarah, writes and tests the software that controls the rover's movements. Some current projects involve working with a scheduler for multiple rover tasks, using image recognition to detect QR codes, creating databases to store sensor data, and retrieving GPS data from a smartphone. This team also works with the electrical team to program the microcontrollers that are responsible for controlling the rover's arm and drivetrain.
+* The **business team**, (still looking for a lead), manages club funds, reaches out to sponsors, creates graphics, and creates a strong social media presence.
+* The **electrical team**, lead by Cam, designs, constructs, and tests the electrical hardware that allows our rover to run. Some current projects involve the rover's battery, microcontroller communications, and motor control.
+* The **mechanical team**, lead by Bryce, designs and builds the body, arm, and drivetrain of the rover. This can range from designing and 3D printing parts, to building them in the machine shop.
+* The **science team**, lead by Elise, designs a game plan for the CIRC Land Speculation task which involves surveying an area of land to evaluate it for temporary or long-term settlements. This will be done through detecting mineral resources, analyzing the soil for water and nutrients, and looking for anything else with scientific potential. After these results are collected, a development plan is created with recommendations for evacuation, resettlement, and long-term development.
+* The **software team**, lead by Josh, writes and tests the software that controls the rover's movements. Some current projects involve working with a scheduler for multiple rover tasks, using image recognition to detect QR codes, creating databases to store sensor data, and retrieving GPS data from a smartphone. This team also works with the electrical team to program the microcontrollers that are responsible for controlling the rover's arm and drivetrain.
 
 # 3. Benefits of Joining a Team
 
