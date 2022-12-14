@@ -7,6 +7,7 @@ This page will be a collection of the motors on the rover or relevant
 Part number 121-81248-130
 * check the datasheet under the part numbering section
 
+Note: Running the PWM at ~3.2 kHz may be a good idea to allow for smooth speeds from 1 to 60 RPM for our motors
 
 ### [Datasheet](https://www.hansen-motor.com/products/data-sheets/dc-motors/Series121-8_2.1inDCPlanetaryGearMotor-Metal.pdf)
 
