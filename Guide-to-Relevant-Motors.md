@@ -1,0 +1,27 @@
+This page will be a collection of the motors on the rover or relevant 
+
+
+# Drive Train 
+**Motor Name: 121-8 Hansen**
+
+### [Datasheet](https://www.hansen-motor.com/products/data-sheets/dc-motors/Series121-8_2.1inDCPlanetaryGearMotor-Metal.pdf)
+
+
+## Motor Controller 
+4 of these for each controllers, check the site below for more information on these things
+> ![image](https://user-images.githubusercontent.com/42494981/207546089-f0c2d8ff-d583-4703-bd59-f9754fa45745.png)
+
+[Site Info]( https://www.cytron.io/p-30amp-5v-30v-dc-motor-driver) 
+
+
+# ARM
+
+# Mini-ARM project
+
+
+# Runt Rover 
+
+
+
+
+
