@@ -3,6 +3,9 @@ This page will be a collection of the motors on the rover or relevant
 
 # Drive Train 
 **Motor Name: 121-8 Hansen**
+Part number 121-81248-130
+* check the datasheet under the part numbering section
+
 
 ### [Datasheet](https://www.hansen-motor.com/products/data-sheets/dc-motors/Series121-8_2.1inDCPlanetaryGearMotor-Metal.pdf)
 
