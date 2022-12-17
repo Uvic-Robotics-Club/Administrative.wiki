@@ -1,18 +1,17 @@
 
+# Step-by-step lab to getting these motors to run
 
-Step-by-step lab to getting these motors to run
+## Pre-Lab Info
 
-# Pre-Lab Info
+## Needed components
 
-# Needed components
+## Wiring 
 
-# Wiring 
+## Software needed
 
-# Software needed
+## Procedure
 
-# Procedure
-
-# Post-Lab
+## Post-Lab
 
 
 
