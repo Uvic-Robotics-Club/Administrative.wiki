@@ -10,6 +10,7 @@
 - [Rover Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Rover-Overview)
 
 ### Lab / Tutorials
+- [Hansen Motor Lab](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Running-the-121-8-Hansen-motors)
 
 ### Software
 - [Guide to Relevant Motors](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Guide-to-Relevant-Motors)
