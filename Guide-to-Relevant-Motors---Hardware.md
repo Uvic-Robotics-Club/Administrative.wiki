@@ -24,6 +24,8 @@ https://docs.arduino.cc/tutorials/generic/secrets-of-arduino-pwm
 [Site Info]( https://www.cytron.io/p-30amp-5v-30v-dc-motor-driver) 
 
 # IMU
+- SEN-15335 (In q-hut)
+- LSM9DS1 (TBO)
 
 # GPS
 
