@@ -28,8 +28,10 @@ https://docs.arduino.cc/tutorials/generic/secrets-of-arduino-pwm
 - LSM9DS1 (TBO)
 
 # GPS
+- https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4279/10263862 (with anton)
 
 # Camera
+- 3 USB camera in qhut link(https://www.amazon.ca/Upgraded-Microphone-NexiGo-Reduction-Teaching/dp/B08BHX7GYY/ref=sr_1_1_sspa?crid=38Q2VMDS5VDBF&keywords=webcam&qid=1667799629&qu=eyJxc2MiOiI1LjYxIiwicXNhIjoiNS4xNyIsInFzcCI6IjQuOTUifQ%3D%3D&sprefix=webcam%2Caps%2C165&sr=8-1-spons&psc=1)
 
 # Depth Camera
 
