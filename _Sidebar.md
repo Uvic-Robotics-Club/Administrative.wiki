@@ -13,7 +13,7 @@
 - [Hansen Motor Lab](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Running-the-121-8-Hansen-motors)
 
 ### Software
-- [Guide to Relevant Motors](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Guide-to-Relevant-Motors)
+- [Guide to Relevant Motors](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Guide-to-Relevant-Motors-and-Hardware)
 - [Base Station to Rover Comms System Design Doc (v0.1)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Requirements-&-Design-Specification-Document-for-Base-station-to-Rover-Communications-System)
 - [VM Ubuntu 20.04 Installation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/VM-Ubuntu-20.04-with-ROS-pre-installed)
 - [GPS Software Setup](https://github.com/Uvic-Robotics-Club/Administrative/wiki/GPS-Software-Setup)
