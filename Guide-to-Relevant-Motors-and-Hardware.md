@@ -7,7 +7,7 @@ This page will be a collection of the motors on the rover or relevant
 Part number 121-81248-130
 * check the datasheet under the part numbering section
 
-Note: Running the PWM at ~3.2 kHz may be a good idea to allow for smooth speeds from 1 to 60 RPM for our motors
+<del> Note: Running the PWM at ~3.2 kHz may be a good idea to allow for smooth speeds from 1 to 60 RPM for our motors </del> 
 Resource to change frequency on arduino
 
 https://www.etechnophiles.com/how-to-change-the-pwm-frequency-of-arduino-nano/
