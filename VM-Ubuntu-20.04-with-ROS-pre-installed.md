@@ -12,7 +12,7 @@ Follow the on-screen instructions in the setup screen and complete the installat
 
 ## Step 3
 
-Download the `.ova` file used to setup your VM by clicking on the following [link](https://uvic-robotics-software-public.s3.us-west-2.amazonaws.com/UVic+Robotics+Dev+VM.zip)
+Download the `.ova` file used to setup your VM by clicking on the following in the discord ask josh :)
 
 ## Step 4
 
