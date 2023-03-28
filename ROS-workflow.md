@@ -9,8 +9,9 @@ source devel/setup.bash
 
 
 
+![ROSworkflow](https://user-images.githubusercontent.com/42494981/228097198-4b44fced-4e88-47ba-b3f1-760230191309.jpg)
 
-![ROSworkflow](https://user-images.githubusercontent.com/42494981/228095934-edb6fba3-d724-4767-b3dd-eb5a7468b399.jpg)
+
 
 
 When starting to work on a new package, make a new folder on the same level as the drivetrain folder. Make a CMakeLists.txt and package file 
