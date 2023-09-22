@@ -12,7 +12,7 @@
 ### Lab / Tutorials
 - [Hansen Motor Lab](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Running-the-121-8-Hansen-motors)
 
-### Software
+### Software (DEPRECATED)
 - [ROS workflow](https://github.com/Uvic-Robotics-Club/Administrative/wiki/ROS-workflow)
 - [Guide to Relevant Motors](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Guide-to-Relevant-Motors-and-Hardware)
 - [Base Station to Rover Comms System Design Doc (v0.1)](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Requirements-&-Design-Specification-Document-for-Base-station-to-Rover-Communications-System)
@@ -22,8 +22,8 @@
 - [Runt Rover](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Runt-Rover)
 - [Computer Vision](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Computer-Vision)
 - [Tutorials](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Software-Tutorials)
-- [(DEPRECATED) System Diagrams](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
-- [(DEPRECATED) Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
+- [System Diagrams](https://github.com/Uvic-Robotics-Club/Administrative/wiki/System-Overview)
+- [Scheduler Documentation](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Scheduler)
 
 ### Electrical
 - [Electrical Team Overview](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Electrical-Team-Overview)
