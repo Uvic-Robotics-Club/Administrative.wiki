@@ -28,22 +28,31 @@ This will contain block diagrams and other information pertaining to the electri
 ![System Overview](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/2023_Rover_Diagram.png)
 _The Block Level Diagram for the Odyssey_
 
-_The current Rover Pinout diagram_
-[Link Text](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/RoverPinOuts.pdf)
-
-[Link to diagram file to update when needed](https://drive.google.com/file/d/1Fu3uRRltC3xhZLvgtYhmV2l1GkE0Vu-y/view?usp=sharing)
-
 # 2. Battery System
 The batteries used on the rover were the Sanyo NCR18650GA Lithium-ion batteries with a nominal voltage of 3.7V, 3500mAH, and peak current of 10A. The battery was assembled by spotwelding the batteries in a 7s, 8p configuration for a 29.4V, 28.8Ah. The batteries were connected to a battery breakout board found on the github and 6AWG cables were soldered onto the battery breakout board.
+![Battery](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/Battery.jpg)
+_The Inside of the Battery_
+
+![Battery_Enclosure](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/Battery_Enclosure.png)
+
+_Battery Enclosure_
 
 # 3. Kill Switch
-The Kill switch for the rover is made with an 80A relay that allows for 2 isolated circuits where one circuit will energize an inductor that will act as a switch for the main circuit to allow for high current to flow.  
+The Kill switch for the rover is made with an 80A relay that allows for 2 isolated circuits where one circuit will energize an inductor that will act as a switch for the main circuit to allow for high current to flow.
+
+![Kill_Switch](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/Kill_Switch.png)
+
+_The Kill Switch_  
 
 # 4. Power Distribution Board
 The power distribution board works by taking the battery voltage of 29.4V to the appropriate output voltages of 24V, 12V, and 5V. The power distribution board comes with current sensing and voltage sensing circuitry to track the battery life and reverse polarity protection to protect the rover in case the rover is plugged in backward.
 
 # 5. Fuse System
 The Fuses used on the rover are automotive fuses which are housed in Blue sea systems fuse blocks, there are 2 fuse blocks on the rover, one for the 12V of the drivetrain, and arm, and one for 24V which operates the BLDC motors in the arm.
+
+![Fuse System](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/Fuse_Blockjpg.jpg)
+
+_Fuse System_  
 
 # 6. Drivetrain System
 The drivetrain system is comprised of 4 12V motors which have an average current draw of 5A, and a stall current of 11A. The motor drivers for the motors
