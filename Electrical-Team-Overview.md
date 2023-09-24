@@ -25,11 +25,10 @@ understand the current thought process at a glance
 The use of this wiki is to make navigation far less clunky and confusing, especially for new members to find information and understand how different parts are connected and the logic behind design decisions. I found that the drive is clunky and confusing with all the different folders and outdated files in them. I myself would have like this wiki when I joined so I hope it makes the club easier to stay in touch with.
 
 # 1. Electrical System Overview
-This will contain block diagrams and other information pertaining to the electrical system at a top level overview.
+This will contain block diagrams and other information pertaining to the electrical system of the 2023 Rover called "Odyssey".
 ## 1.1 Overview Wiring Diagram
-![System Overview](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/System_Overview.PNG)
-_An old electrical block diagram for the system with the power system and micro controller layout will be updated to reflect design changes_
-* 12v and 5v regulator are changing, trying a design with H-bridges
+![System Overview](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/2023_Rover_Diagram.png)
+_The Block Level Diagram for the Odyssey_
 
 _The current Rover Pinout diagram_
 [Link Text](https://github.com/Uvic-Robotics-Club/Administrative/blob/master/wiki_images/electrical/RoverPinOuts.pdf)
