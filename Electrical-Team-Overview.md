@@ -1,14 +1,12 @@
 # Contents 
 0. [Electrical Wiki Readme](#0-Electrical-Wiki-Readme)
 1. [Electrical System Overview](#1-Electrical-System-Overview)
-2. [Drive Train](#2-Drivetrain)
-3. [H-Bridges](#3-H-Bridges)
-4. [Electrical Work Update Summer 2020](#4-Electrical-Work-Update-Summer-2020)
-5. [Arm Overview](#5-Arm-Overview)
-6. [Physical Chassis](#6-Physical-Chassis)
-7. [Fall 2020 Status](#7-Fall-2020-Status)
-8. [Discussion Needed](#8-Discussion-Needed)
-9. [Links](#9-Links)
+2. [Battery System](#2-Battery-System)
+3. [Kill Switch](#3-Kill-Switch)
+4. [Power Distribution Board] (#4-Power-Distribution-Board)
+5. [Relay System] (#5-Relay-System)
+6. [Drivetrain System] (#6-Drivetrain-System)
+7. [Arm Overview] (#7-Arm-Overview)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -35,29 +33,20 @@ _The current Rover Pinout diagram_
 
 [Link to diagram file to update when needed](https://drive.google.com/file/d/1Fu3uRRltC3xhZLvgtYhmV2l1GkE0Vu-y/view?usp=sharing)
 
-# 2. Drivetrain
-This is where all work related to the [drivetrain](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Drivetrain) will be stored
+# 2. Battery System
+The batteries used on the rover were the Sanyo NCR18650GA Lithium-ion batteries with a nominal voltage of 3.7V, 3500mAH, and peak current of 10A. The battery was assembled by spotwelding the batteries in a 7s, 8p configuration for a 29.4V, 28.8Ah. The batteries were connected to a battery breakout board found on the github and 6AWG cables were soldered onto the battery breakout board.
 
-# 3. H-Bridges
-Currently, the electrical team is designing custom H-bridges for the DC motors in the base and arm of the rover [H-bridge](https://drive.google.com/drive/folders/1ed6n7545uJat1UMME45FoMKGFkKC1W4G). For the upcoming 2021 Canadian International Rover Competition, the electrical team plans to use the Cytron MD10C to drive the motors.
+# 3. Kill Switch
+The Kill switch for the rover is made with an 80A relay that allows for 2 isolated circuits where one circuit will energize an inductor that will act as a switch for the main circuit to allow for high current to flow.  
 
-# 4. Electrical Work Update Summer 2020
-1. Battery Decision
-- [Battery And Power](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Battery-And-Power)
-2. Power Protection System
-- [Battery And Power](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Battery-And-Power)
-3. Microcontroller
-- [Microcontroller](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Microcontroller)
-4. USB connectors
-- [miscellaneous and external devices](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Miscellaneous-sensors-and-external-devices)
-5. Future action
-- look at projects similar to this rover to see what they use as a battery source
+# 4. Power Distribution Board
+The power distribution board works by taking the battery voltage of 29.4V to the appropriate output voltages of 24V, 12V, and 5V. The power distribution board comes with current sensing and voltage sensing circuitry to track the battery life and reverse polarity protection to protect the rover in case the rover is plugged in backward.
 
-# 5. Arm Overview
-[This](https://github.com/Uvic-Robotics-Club/Administrative/wiki/Arm-Overview) is where all the work related to the arm will be stored
+# 5. Relay System
+The relays used on the rover are automotive fuses which are housed in Blue sea systems fuse blocks, there are 2 fuse blocks on the rover, one for the 12V of the drivetrain, and arm, and one for 24V which operates the BLDC motors in the arm.
 
-# 6. Physical Chassis
-- Reference ground for the 3 or 5 V electronics, I think it was suggested to use a screw before
+# 6. Drivetrain System
+The drivetrain system is comprised of 4 12V motors which have an average current draw of 5A, and a stall current of 11A. The motor drivers for the motors
 
 # 7. Winter 2021
 Tasks:
