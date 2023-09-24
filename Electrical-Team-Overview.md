@@ -3,10 +3,10 @@
 1. [Electrical System Overview](#1-Electrical-System-Overview)
 2. [Battery System](#2-Battery-System)
 3. [Kill Switch](#3-Kill-Switch)
-4. [Power Distribution Board] (#4-Power-Distribution-Board)
-5. [Relay System] (#5-Relay-System)
-6. [Drivetrain System] (#6-Drivetrain-System)
-7. [Arm Overview] (#7-Arm-Overview)
+4. [Power Distribution Board](#4-Power-Distribution-Board)
+5. [Fuse System](#5-Fuse-System)
+6. [Drivetrain System](#6-Drivetrain-System)
+7. [Arm Overview](#7-Arm-Overview)
 
 # 0. Electrical Wiki Readme
 This is where the general topics for electrical related things will be posted. 
@@ -42,21 +42,14 @@ The Kill switch for the rover is made with an 80A relay that allows for 2 isolat
 # 4. Power Distribution Board
 The power distribution board works by taking the battery voltage of 29.4V to the appropriate output voltages of 24V, 12V, and 5V. The power distribution board comes with current sensing and voltage sensing circuitry to track the battery life and reverse polarity protection to protect the rover in case the rover is plugged in backward.
 
-# 5. Relay System
-The relays used on the rover are automotive fuses which are housed in Blue sea systems fuse blocks, there are 2 fuse blocks on the rover, one for the 12V of the drivetrain, and arm, and one for 24V which operates the BLDC motors in the arm.
+# 5. Fuse System
+The Fuses used on the rover are automotive fuses which are housed in Blue sea systems fuse blocks, there are 2 fuse blocks on the rover, one for the 12V of the drivetrain, and arm, and one for 24V which operates the BLDC motors in the arm.
 
 # 6. Drivetrain System
 The drivetrain system is comprised of 4 12V motors which have an average current draw of 5A, and a stall current of 11A. The motor drivers for the motors
 
-
-# 7. 2024 Projects
-Tasks:
-1. Test Motor drivers and motors to find max current
-2. Insert Battery Management System to regulate voltage in rover:
-- Add 5v buck convertor for Control systems
-- Add 12v buck convertor for motor systems
-3. Find Battery to power rover (Lithium ion batteries 24-36v)
-4. Connect Raspberry Pi to Arduino Mega's via I2C or a USB ports 
+# 7. Arm Overview
+The rover's arm has 6 degrees of freedom, with the base being a 12V stepper motor, the shoulder and elbow being 24V brushless dc motors with built in encoders, and the wrist y and wrist x motors being 12V stepper motors and the gripper being a 12V linear actuator.
  
 # 8. Links
 - [Electrical Git page](https://github.com/Uvic-Robotics-Club/Electrical)
