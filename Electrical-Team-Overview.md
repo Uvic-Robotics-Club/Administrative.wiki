@@ -48,7 +48,8 @@ The relays used on the rover are automotive fuses which are housed in Blue sea s
 # 6. Drivetrain System
 The drivetrain system is comprised of 4 12V motors which have an average current draw of 5A, and a stall current of 11A. The motor drivers for the motors
 
-# 7. Winter 2021
+
+# 7. 2024 Projects
 Tasks:
 1. Test Motor drivers and motors to find max current
 2. Insert Battery Management System to regulate voltage in rover:
